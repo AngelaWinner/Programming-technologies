@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ярмарка Хенд-Майд — Витрина магазина</title>
+  <title>Ярмарка Хенд-Мейд — Витрина магазина</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -15,6 +15,7 @@
     </div>
 
     <nav class="main-nav" aria-label="Навигация покупателя">
+      <span class="role-badge"></span>
       <a href="index.html" class="nav-link active">Витрина</a>
       <a href="cart.html" class="nav-link">Корзина (2)</a>
       <a href="orders.html" class="nav-link">Мои заказы</a>
@@ -39,9 +40,6 @@
         <label for="seller-filter">Мастер / Продавец</label>
         <select id="seller-filter">
           <option value="all">Все мастера</option>
-          <option value="1">Мастерская «Глина и Огонь»</option>
-          <option value="2">Ателье «Льняной край»</option>
-          <option value="3">Кожевенная «Старый дуб»</option>
         </select>
         <span class="annotation">Отбирает товары конкретного продавца</span>
       </div>
@@ -69,79 +67,7 @@
       </div>
     </section>
 
-    <section class="products-grid" aria-label="Каталог товаров">
-      <article class="card">
-        <div>
-          <div class="product-img-placeholder">[Фото: Керамическая кружка «Лесной мох»]</div>
-          <h2 class="product-title">Керамическая кружка «Лесной мох»</h2>
-          <p class="product-seller">Мастер: Глина и Огонь (★ 4.9)</p>
-          <p class="product-desc">Ручная лепка из шамотной глины, глазурь с эффектом натурального камня, 350 мл.</p>
-        </div>
-        <div>
-          <div class="product-price">45.00 BYN</div>
-          <div class="btn-group-col">
-            <a href="cart.html" class="btn">Добавить в корзину</a>
-            <span class="annotation">Переводит на «ЭкранКорзины» и добавляет 1 ед. товара</span>
-            <a href="product.html" class="btn btn-outline btn-sm">Подробнее и отзывы</a>
-            <span class="annotation">Открывает экран просмотра товара и форму добавления отзыва</span>
-          </div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div>
-          <div class="product-img-placeholder">[Фото: Льняной шоппер с вышивкой]</div>
-          <h2 class="product-title">Льняной шоппер с вышивкой</h2>
-          <p class="product-seller">Мастер: Ателье «Льняной край» (★ 5.0)</p>
-          <p class="product-desc">100% белорусский умягченный лён, ручная вышивка полевых цветов гладью.</p>
-        </div>
-        <div>
-          <div class="product-price">60.00 BYN</div>
-          <div class="btn-group-col">
-            <a href="cart.html" class="btn">Добавить в корзину</a>
-            <span class="annotation">Переводит на «ЭкранКорзины» и добавляет 1 ед. товара</span>
-            <a href="product.html" class="btn btn-outline btn-sm">Подробнее и отзывы</a>
-            <span class="annotation">Открывает экран просмотра товара и форму добавления отзыва</span>
-          </div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div>
-          <div class="product-img-placeholder">[Фото: Кожаный картхолдер ручной прошивки]</div>
-          <h2 class="product-title">Кожаный картхолдер «Орех»</h2>
-          <p class="product-seller">Мастер: Кожевенная «Старый дуб» (★ 4.8)</p>
-          <p class="product-desc">Натуральная кожа растительного дубления, седельный шов вощеной нитью.</p>
-        </div>
-        <div>
-          <div class="product-price">55.00 BYN</div>
-          <div class="btn-group-col">
-            <a href="cart.html" class="btn">Добавить в корзину</a>
-            <span class="annotation">Переводит на «ЭкранКорзины» и добавляет 1 ед. товара</span>
-            <a href="product.html" class="btn btn-outline btn-sm">Подробнее и отзывы</a>
-            <span class="annotation">Открывает экран просмотра товара и форму добавления отзыва</span>
-          </div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div>
-          <div class="product-img-placeholder">[Фото: Соевая ароматическая свеча]</div>
-          <h2 class="product-title">Свеча в кокосовой скорлупе</h2>
-          <p class="product-seller">Мастер: Тепло Дома (★ 4.7)</p>
-          <p class="product-desc">Натуральный соевый воск, деревянный фитиль с легким треском, аромат кедра и ванили.</p>
-        </div>
-        <div>
-          <div class="product-price">32.00 BYN</div>
-          <div class="btn-group-col">
-            <a href="cart.html" class="btn">Добавить в корзину</a>
-            <span class="annotation">Переводит на «ЭкранКорзины» и добавляет 1 ед. товара</span>
-            <a href="product.html" class="btn btn-outline btn-sm">Подробнее и отзывы</a>
-            <span class="annotation">Открывает экран просмотра товара и форму добавления отзыва</span>
-          </div>
-        </div>
-      </article>
-    </section>
+    <section class="products-grid" id="products-tape" aria-label="Каталог товаров"></section>
 
     <section class="pagination-block" aria-label="Пагинация каталога">
       <button type="button" class="btn btn-outline">Загрузить ещё товары</button>
@@ -168,5 +94,8 @@
     </div>
   </footer>
 
+  <script src="data.js"></script>
+  <script src="collection.js"></script>
+  <script src="view.js"></script>
 </body>
 </html>
